@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">KBN Industries interlocking engineering monogram</title>
+  <desc id="desc">A detailed industrial gear emblem with the letters K, B and N fused into one precision-machining symbol.</desc>
+  <defs>
+    <linearGradient id="body" x1="55" y1="38" x2="458" y2="478" gradientUnits="userSpaceOnUse"><stop stop-color="#3f6074"/><stop offset=".55" stop-color="#1b3445"/><stop offset="1" stop-color="#0c161e"/></linearGradient>
+    <linearGradient id="steel" x1="148" y1="134" x2="370" y2="365" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".34" stop-color="#bdccd0"/><stop offset=".7" stop-color="#f7fbf8"/><stop offset="1" stop-color="#80959c"/></linearGradient>
+    <linearGradient id="orange" x1="177" y1="160" x2="340" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#ffb083"/><stop offset=".48" stop-color="#f27a3c"/><stop offset="1" stop-color="#be4821"/></linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#02070a" flood-opacity=".55"/></filter>
+    <clipPath id="monogramCrop"><circle cx="256" cy="256" r="105"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="98" fill="url(#body)"/>
+  <path d="M256 36l20 39 44-12 15 43 45 4 4 45 43 15-12 44 39 20-24 38 24 38-39 20 12 44-43 15-4 45-45 4-15 43-44-12-20 39-38-24-38 24-20-39-44 12-15-43-45-4-4-45-43-15 12-44-39-20 24-38-24-38 39-20-12-44 43-15 4-45 45-4 15-43 44 12 20-39 38 24z" fill="#f27a3c"/>
+  <path d="M256 65l17 34 39-11 14 38 40 4 4 40 38 14-11 39 34 17-21 34 21 34-34 17 11 39-38 14-4 40-40 4-14 38-39-11-17 34-34-21-34 21-17-34-39 11-14-38-40-4-4-40-38-14 11-39-34-17 21-34-21-34 34-17-11-39 38-14 4-40 40-4 14-38 39 11 17-34 34 21z" fill="none" stroke="#ffd1b8" stroke-width="4" opacity=".82"/>
+  <circle cx="256" cy="256" r="164" fill="#0c1820" stroke="#dce7e5" stroke-width="6"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#f27a3c" stroke-width="10" stroke-dasharray="3 15" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="124" fill="url(#steel)" stroke="#6f8892" stroke-width="7"/>
+  <circle cx="256" cy="256" r="107" fill="#edf3f0" stroke="#f27a3c" stroke-width="4"/>
+  <g fill="#f27a3c"><circle cx="256" cy="137" r="6"/><circle cx="359" cy="196" r="6"/><circle cx="359" cy="316" r="6"/><circle cx="256" cy="375" r="6"/><circle cx="153" cy="316" r="6"/><circle cx="153" cy="196" r="6"/></g>
+  <image href="kbn-monogram.jpg" x="151" y="151" width="210" height="210" preserveAspectRatio="xMidYMid slice" clip-path="url(#monogramCrop)" filter="url(#drop)"/>
+  <circle cx="256" cy="256" r="105" fill="none" stroke="#101b24" stroke-width="7"/>
+  <circle cx="256" cy="256" r="111" fill="none" stroke="#fff" stroke-width="2" opacity=".58"/>
+  <g stroke="#f27a3c" stroke-width="4" stroke-linecap="round"><path d="M134 256h24"/><path d="M354 256h24"/><path d="M256 134v24"/><path d="M256 354v24"/></g>
+  <circle cx="256" cy="256" r="153" fill="none" stroke="#fff" stroke-width="2" opacity=".3"/>
+</svg>
