@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KBN Industries — precision machining and metalwork in India.">
+  <link rel="icon" type="image/jpeg" href="kbn-logo-gear-combined.jpg">
+  <title>KBN Industries | Precision Machining & Metalwork</title>
+  <style>
+    :root { --ink:#101923; --steel:#25394b; --orange:#ed6b2f; --paper:#f5f6f4; --line:#dbe0df; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); font-family:Arial, Helvetica, sans-serif; background:var(--paper); line-height:1.5; }
+    .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; }
+    header { background:var(--ink); color:white; position:sticky; top:0; z-index:5; border-bottom:1px solid #334450; }
+    nav { min-height:70px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:white; font-size:20px; font-weight:800; letter-spacing:.05em; }
+    .brand span { color:var(--orange); }
+    .brand img { width:38px; height:38px; }
+    .links { display:flex; flex-wrap:wrap; gap:20px; }
+    .links a { color:#dbe5e8; text-decoration:none; font-size:14px; font-weight:700; }
+    .hero { color:white; position:relative; background:linear-gradient(90deg, rgba(10,20,28,.94) 0%, rgba(13,31,42,.84) 48%, rgba(12,26,34,.52) 100%), url('assets/spm/spm-1.jpg') center/cover; overflow:hidden; }
+    .hero:after { content:""; position:absolute; width:420px; height:420px; right:-170px; top:-180px; border:48px solid rgba(237,107,47,.75); border-radius:50%; box-shadow:0 0 0 25px rgba(255,255,255,.07); }
+    .hero .wrap { min-height:565px; display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:42px; }
+    .eyebrow { color:#ff9a68; text-transform:uppercase; letter-spacing:.14em; font-size:12px; font-weight:800; }
+    h1 { max-width:680px; font-size:clamp(42px, 6vw, 73px); letter-spacing:-.05em; line-height:.98; margin:14px 0 23px; }
+    .hero p { color:#d7e0e4; max-width:590px; font-size:18px; }
+    .actions { margin-top:32px; display:flex; flex-wrap:wrap; gap:12px; }
+    .button { display:inline-block; padding:14px 20px; background:var(--orange); color:#fff; text-decoration:none; font-weight:800; border:2px solid var(--orange); }
+    .button.alt { background:transparent; border-color:#95a8b1; }
+    .hero .wrap { position:relative; z-index:1; }
+    .machine-art { position:relative; height:360px; border:1px solid rgba(255,255,255,.42); overflow:hidden; box-shadow:18px 20px 0 rgba(0,0,0,.2); }
+    .machine-art img { width:100%; height:100%; object-fit:cover; display:block; }
+    .machine-art:after { content:"PRECISION / PERFORMANCE"; position:absolute; bottom:29px; left:28px; color:#ffb08a; letter-spacing:.18em; font-size:12px; font-weight:bold; }
+    .stats { background:var(--orange); color:#fff; }
+    .stats .wrap { display:grid; grid-template-columns:repeat(3, 1fr); }
+    .stat { padding:25px 10px; text-align:center; border-right:1px solid rgba(255,255,255,.35); }
+    .stat:last-child { border:0; } .stat strong { display:block; font-size:30px; } .stat span { font-size:13px; font-weight:bold; }
+    section { padding:85px 0; } .section-label { color:var(--orange); font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+    h2 { font-size:clamp(31px, 4vw, 48px); line-height:1.06; letter-spacing:-.04em; margin:9px 0 18px; }
+    .intro { max-width:690px; color:#53616a; font-size:18px; }
+    .equipment { background:#fff; }
+    .cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; margin-top:35px; }
+    .card { background:var(--paper); border:1px solid var(--line); padding:25px; min-height:170px; }
+    .number { color:var(--orange); font-size:13px; font-weight:800; } .card h3 { font-size:21px; margin:10px 0 8px; } .card p { color:#53616a; margin:0; }
+    .gallery { display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:14px; margin-top:42px; }
+    .gallery figure { margin:0; min-height:255px; position:relative; overflow:hidden; background:#243947; }
+    .gallery img { display:block; width:100%; height:100%; min-height:255px; object-fit:cover; transition:transform .3s ease; }
+    .gallery figure:hover img { transform:scale(1.04); }
+    .gallery figcaption { position:absolute; bottom:0; left:0; right:0; padding:25px 17px 15px; color:#fff; font-weight:800; background:linear-gradient(transparent, rgba(8,15,20,.9)); }
+    .capabilities { background:var(--steel); color:#fff; }
+    .capabilities .intro { color:#d2dce0; } .grid-two { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:30px; }
+    .service { border-top:1px solid #657987; padding:20px 0; font-weight:bold; color:#fff; }
+    .quote { background:#e8ece9; } .contact { display:grid; grid-template-columns:1.1fr .9fr; gap:50px; align-items:center; }
+    .contact-box { background:var(--ink); color:white; padding:34px; } .contact-box h3 { font-size:25px; margin:0 0 10px; }
+    .contact-box a { display:block; color:#fff; font-size:18px; margin:12px 0; text-decoration:none; font-weight:bold; }
+    .quote-form { display:grid; gap:12px; margin-top:20px; } .quote-form label { color:#d8e3e5; font-size:12px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; }
+    .quote-form input, .quote-form textarea { width:100%; margin-top:5px; padding:11px 12px; border:1px solid #6d8089; border-radius:0; background:#f7faf8; color:var(--ink); font:inherit; }
+    .quote-form textarea { min-height:82px; resize:vertical; } .quote-form .button { text-align:center; cursor:pointer; font:inherit; }
+    .small-note { color:#afc0c5; font-size:12px; margin:0; }
+    footer { padding:24px 0; background:#0c131a; color:#aebdc3; font-size:13px; } footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    .work{background:#fff}.work h3{font-size:26px;margin:45px 0 6px}.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.work-grid figure{margin:0;background:#101923}.work-grid img,.work-grid video{display:block;width:100%;height:280px;object-fit:cover;background:#fff}.work-grid .parts img{object-fit:contain}.work-grid figcaption{color:#fff;font-weight:700;padding:12px 14px;font-size:14px}
+    .tagline{background:var(--ink);color:#fff;text-align:center}.tagline .logo{width:110px;height:110px;border-radius:50%}.tagline h2{color:#fff;letter-spacing:.06em;margin-bottom:4px}.tagline .precision{color:var(--orange);font-weight:800;letter-spacing:.28em;text-transform:uppercase}.tagline .line{font-size:clamp(24px,4vw,40px);font-weight:800;margin-top:22px}
+    @media (max-width:720px){.work-grid{grid-template-columns:1fr}}
+    @media (max-width:720px) { .links { display:none; } .hero .wrap, .contact { grid-template-columns:1fr; padding:65px 0; } .hero .wrap { min-height:auto; } .machine-art { height:235px; } .cards, .gallery { grid-template-columns:1fr; } .grid-two { grid-template-columns:1fr; } .stats .wrap { grid-template-columns:1fr; } .stat { border-right:0; border-bottom:1px solid rgba(255,255,255,.35); } section { padding:60px 0; } }
+  </style>
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="#home"><img src="kbn-logo-gear-combined.jpg" alt="KBN Industries emblem">KBN <span>INDUSTRIES</span></a><div class="links"><a href="#equipment">Equipment</a><a href="#work">Our Work</a><a href="#capabilities">Capabilities</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap"><div><div class="eyebrow">SPM Machines · CNC Parts · Defence & Aerospace</div><h1>Built for the work that matters.</h1><p>KBN Industries builds SPM and custom machines and delivers precision CNC, defence and aerospace parts—made to your drawing, specification and deadline.</p><div class="actions"><a class="button" href="tel:+919391123633">Call +91 93911 23633</a><a class="button" href="tel:+918686669786">Call +91 86866 69786</a><a class="button alt" href="#equipment">View Our Machines</a></div></div><div class="machine-art"><img src="assets/spm/spm-3.jpg" alt="Custom SPM machine built by KBN Industries"></div></div></section>
+    <div class="stats"><div class="wrap"><div class="stat"><strong>30+</strong><span>Years of Experience</span></div><div class="stat"><strong>30</strong><span>Machines in Our Workshop</span></div><div class="stat"><strong>30+</strong><span>Skilled Employees</span></div></div></div>
+    <section class="equipment" id="equipment"><div class="wrap"><div class="section-label">Our workshop</div><h2>30 machines. One reliable manufacturing partner.</h2><p class="intro">From one-off components to repeat production, our in-house machinery gives us the flexibility to take on a wide range of metalworking requirements.</p><div class="cards"><article class="card"><div class="number">CNC MILLING</div><h3>CNC Milling Machine — 1100 × 650 × 650</h3><p>New machine for precision milling of accurate, repeatable components.</p></article><article class="card"><div class="number">CNC TURNING</div><h3>ACE CNC Lathe</h3><p>CNC turning for precision shafts and turned components.</p></article><article class="card"><div class="number">MILLING</div><h3>HMT FM2 & BFW Milling Machines</h3><p>Versatile milling for components, tools, jigs and fixtures.</p></article><article class="card"><div class="number">GRINDING</div><h3>Surface Grinding Machine — 1 Metre</h3><p>Precision surface finishing for demanding metal components.</p></article><article class="card"><div class="number">TURNING</div><h3>Lathe Machines — 7 Feet & 4.5 Feet</h3><p>Turning capability for component manufacture and repair.</p></article><article class="card"><div class="number">PRODUCTION</div><h3>Traub Machines — 20 Nos</h3><p>High-volume production turning for consistent, dependable output.</p></article><article class="card"><div class="number">DRILLING</div><h3>Drilling Machine — 1 Inch</h3><p>Drilling capacity to support fabrication and production work.</p></article><article class="card"><div class="number">INSPECTION</div><h3>Surface Plate 1m × 1m & QC Equipment</h3><p>Inspection and quality-control equipment for checking every job.</p></article><article class="card"><div class="number">FACILITY</div><h3>3,840 Sq. Ft. · 70 HP · 3 Ton Crane</h3><p>Ground and first floor facility with 70 HP sanctioned load and a 3-ton monorail crane.</p></article></div></div></section>
+    <section class="work" id="work"><div class="wrap"><div class="section-label">Our work</div><h2>SPMs, custom machines & precision parts.</h2><p class="intro">Real work from our workshop — special purpose machines, custom machines, CNC parts, and components for defence and aerospace applications.</p>
+<h3>SPM & Custom Machines</h3><div class="work-grid"><figure><img src="assets/spm/spm-1.jpg" alt="SPM custom machine 1" loading="lazy"><figcaption>SPM / Custom Machine 1</figcaption></figure><figure><img src="assets/spm/spm-2.jpg" alt="SPM custom machine 2" loading="lazy"><figcaption>SPM / Custom Machine 2</figcaption></figure><figure><img src="assets/spm/spm-3.jpg" alt="SPM custom machine 3" loading="lazy"><figcaption>SPM / Custom Machine 3</figcaption></figure><figure><img src="assets/spm/spm-4.jpg" alt="SPM custom machine 4" loading="lazy"><figcaption>SPM / Custom Machine 4</figcaption></figure><figure><img src="assets/spm/spm-5.jpg" alt="SPM custom machine 5" loading="lazy"><figcaption>SPM / Custom Machine 5</figcaption></figure><figure><img src="assets/spm/spm-6.jpg" alt="SPM custom machine 6" loading="lazy"><figcaption>SPM / Custom Machine 6</figcaption></figure><figure><img src="assets/spm/spm-7.jpg" alt="SPM custom machine 7" loading="lazy"><figcaption>SPM / Custom Machine 7</figcaption></figure><figure><video src="assets/spm/spm-video-1.mp4" controls preload="metadata"></video><figcaption>SPM Machine in Operation 1</figcaption></figure><figure><video src="assets/spm/spm-video-2.mp4" controls preload="metadata"></video><figcaption>SPM Machine in Operation 2</figcaption></figure></div>
+<h3>CNC Parts</h3><div class="work-grid parts"><figure><img src="assets/cnc-parts/cnc-part-1.jpg" alt="CNC machined part 1" loading="lazy"><figcaption>CNC Part 1</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-2.jpg" alt="CNC machined part 2" loading="lazy"><figcaption>CNC Part 2</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-3.jpg" alt="CNC machined part 3" loading="lazy"><figcaption>CNC Part 3</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-4.jpg" alt="CNC machined part 4" loading="lazy"><figcaption>CNC Part 4</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-5.jpg" alt="CNC machined part 5" loading="lazy"><figcaption>CNC Part 5</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-6.jpg" alt="CNC machined part 6" loading="lazy"><figcaption>CNC Part 6</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-7.jpg" alt="CNC machined part 7" loading="lazy"><figcaption>CNC Part 7</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-8.jpg" alt="CNC machined part 8" loading="lazy"><figcaption>CNC Part 8</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-9.jpg" alt="CNC machined part 9" loading="lazy"><figcaption>CNC Part 9</figcaption></figure><figure><img src="assets/cnc-parts/cnc-part-10.jpg" alt="CNC machined part 10" loading="lazy"><figcaption>CNC Part 10</figcaption></figure></div>
+<h3>Defence & Aerospace Parts</h3><p class="intro">Precision-machined components manufactured to drawing and specification for defence and aerospace requirements, with the same care for tolerance, finish and deadline.</p>
+</div></section>
+<section class="capabilities" id="capabilities"><div class="wrap"><div class="section-label">What we do</div><h2>Tell us what you need made.</h2><p class="intro">We manufacture and machine metal parts for industrial applications. Bring us a drawing, a sample or a problem—we will help you build the solution.</p><div class="grid-two"><div><div class="service">CNC machining</div><div class="service">Turning & milling</div><div class="service">Surface grinding</div></div><div><div class="service">Drilling & press work</div><div class="service">SPM & custom machines</div><div class="service">Defence & aerospace parts</div><div class="service">Custom machine parts</div><div class="service">Metal fabrication & repair</div></div></div></div></section>
+    <section class="quote" id="about"><div class="wrap contact"><div><div class="section-label">KBN Industries</div><h2>Experience you can put into production.</h2><p class="intro">KBN Industries is an engineering and manufacturing company with over 30 years of industry experience, based at Balanagar, Hyderabad. We specialise in the design, development and fabrication of Special Purpose Machines (SPMs), jigs, fixtures, precision machine spares and custom-built components.</p><p class="intro">Our services include CNC turning, CNC milling, SPM reverse engineering, custom fabrication, sheet-metal works and machine retrofitting — serving diverse industrial requirements with a focus on accuracy, quality and timely delivery.</p><p class="intro"><strong>Our vision:</strong> cutting-edge engineering services that enhance operational efficiency, maximise cost-effectiveness and ensure dependable manufacturing outcomes.</p><p class="intro"><strong>Our mission:</strong> to empower industrial clients by minimising expenditure, maximising manufacturing throughput and attaining superior performance through robust, high-precision technical solutions.</p><p class="intro"><strong>Our strength:</strong> an experienced team, versatile manufacturing capabilities and the commitment to serve as a trusted engineering and technology partner — from component development to machine manufacturing and upgrades.</p></div><div class="contact-box" id="contact"><h3>Request a quote.</h3><p>Tell us about the part or metalwork you need. We will get back to you soon.</p><a href="tel:+919391123633">+91 93911 23633</a><a href="tel:+918686669786">+91 86866 69786</a><a href="mailto:kbnindustries1@gmail.com">kbnindustries1@gmail.com</a><form class="quote-form" id="quote-form"><label>Your name<input name="name" required autocomplete="name" placeholder="Your full name"></label><label>Phone number<input name="phone" required type="tel" autocomplete="tel" placeholder="Your phone number"></label><label>Email address<input name="email" required type="email" autocomplete="email" placeholder="you@example.com"></label><label>Part / job details<textarea name="details" required placeholder="Material, dimensions, drawing details and required work"></textarea></label><label>Quantity<input name="quantity" placeholder="Example: 50 pieces"></label><button class="button" type="submit">Send Quote Request</button><p class="small-note">Submitting opens a prepared email to KBN Industries.</p></form></div></div></section>
+  <section class="tagline"><div class="wrap"><img class="logo" src="kbn-logo-gear-combined.jpg" alt="KBN Industries logo"><h2>KBN INDUSTRIES</h2><div class="precision">Precision Metal Solutions</div><div class="line">Built to Your Drawing, Sample, Specification &amp; Deadline.</div></div></section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 KBN Industries. All rights reserved.</span><span>Precision Machining & Metalwork</span></div></footer>
+  <script>
+    document.getElementById('quote-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const data = new FormData(this);
+      const message = [
+        'New quote request from the KBN Industries website', '',
+        'Name: ' + data.get('name'),
+        'Phone: ' + data.get('phone'),
+        'Email: ' + data.get('email'),
+        'Quantity: ' + (data.get('quantity') || 'Not specified'), '',
+        'Part / job details:', data.get('details')
+      ].join('\n');
+      window.location.href = 'mailto:kbnindustries1@gmail.com?subject=' + encodeURIComponent('Quote Request from ' + data.get('name')) + '&body=' + encodeURIComponent(message);
+    });
+  </script>
+</body>
+</html>
